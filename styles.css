@@ -1,0 +1,169 @@
+@charset "utf-8";
+/*
+   sample start file for final project - educational use only
+   
+   Author: Jordan Friesen   
+   Date:12/15/26     
+   
+  
+
+*/
+
+* {
+    margin: 0; 
+    padding: 0;
+}
+
+img.imgCen {
+	margin-right: auto;
+	margin-left: auto;
+	display: block;
+}
+
+body {
+    font-size: 1.1em;
+    font-family: Arial, Helvetica, sans-serif;
+	background-image: url("images/coffeebackground.png");
+}
+
+#container {
+    width: 930px;
+    border-width: 1px;
+    margin: 0 auto;
+    background-color: bisque;
+}
+
+
+header {
+    width: 910px;	/* reduced by 20px to accommodate shadow */
+    margin-bottom: 30px;
+    margin-top: 10px;
+    text-align: center;
+    border: 1px solid #888888;
+    box-shadow: 15px 15px 5px 0 #888888;
+    border-radius: 25px;  	
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+}
+
+nav {
+    width: auto;
+    margin: 0 5px; 
+    padding: 10px;
+    float: none;
+    text-align: center;
+}
+
+nav ul {
+    font-weight: bold;
+    list-style: none;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 15px;
+}
+
+nav ul li a {
+    padding: 5px;
+    color: darkolivegreen;
+    text-decoration: none;
+    display:inline-block;
+}
+
+nav ul li a:hover {
+    background: gray;
+    border-radius: 10px;
+    color: white;
+}
+
+#main {
+    width: 446px;
+    padding: 10px;
+    float: left;
+    color: black;
+    border-left: none;
+    border-right: 2px solid;    
+    
+}
+
+#main p {
+    text-indent: 1.5em;
+}
+
+figure{
+    padding-top: 10px;
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+}
+
+aside {
+    width: 200px;
+    margin: 0 5px 0 5px;
+    padding: 10px;
+    float: left;
+}
+
+aside p {
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+h1{
+	font-size: 2.0em;
+	text-align: center;
+    padding-bottom: 0.5em;
+	
+}
+h2 {
+    font-size: 1.4em;
+    text-align: center;
+    padding-bottom: 0.5em;
+}
+
+h3 {
+    text-align: center;
+    padding-bottom: 0.5em;
+    padding-top: 0.5em;
+}
+
+footer {
+    width: 910px;
+    margin: 0;
+    padding: 10px;
+    background-color: slategrey;
+    clear: both;
+    color: wheat;
+    font-weight: bold;
+    text-align: center;
+	border-bottom-left-radius: 25px;
+	border-bottom-right-radius: 25px;
+}
+
+#wrapper {
+    width: 930px;
+    margin-bottom: 10px;
+    border: 2px solid;
+    border-radius: 25px;
+}
+
+/* navigation for footer */
+footer a:link {
+    color: beige;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: beige;
+    background-color: grey;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
