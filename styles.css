@@ -18,6 +18,8 @@ img.imgCen {
 	margin-right: auto;
 	margin-left: auto;
 	display: block;
+	box-shadow: 15px 15px 15px 0 #888888;
+	border-radius: 15px;
 }
 
 body {
@@ -169,3 +171,17 @@ footer a:hover {
     text-decoration: underline;
 }
 
+.flavor-list {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 10px;
+	list-style-type: disc;
+	padding-left: 25px
+}
+
+aside {
+    width: 400px;
+    margin: 0 5px;
+    padding: 10px;
+    float: left;
+}
