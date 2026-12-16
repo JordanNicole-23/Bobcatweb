@@ -137,12 +137,135 @@ h2 {
     text-align: center;
     padding-bottom: 0.5em;
 }
+.reservation {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f3f6ef;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.reservation h2 {
+    text-align: center;
+    color: #365b40;
+}
+
+.reservation p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.reservation form {
+    display: flex;
+    flex-direction: column;
+}
+
+.reservation label {
+    margin-bottom: 6px;
+    color: #365b40;
+    font-weight: bold;
+}
+
+.reservation input,
+.reservation select,
+.reservation textarea {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #c6d3c2;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.reservation textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.reservation button {
+    background-color: #52785a;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reservation button:hover {
+    background-color: #365b40;
+}
+
 
 h3 {
     text-align: center;
     padding-bottom: 0.5em;
     padding-top: 0.5em;
 }
+
+
+.reservation {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f3f6ef;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.reservation h2 {
+    text-align: center;
+    color: #365b40;
+}
+
+.reservation p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.reservation form {
+    display: flex;
+    flex-direction: column;
+}
+
+.reservation label {
+    margin-bottom: 6px;
+    color: #365b40;
+    font-weight: bold;
+}
+
+.reservation input,
+.reservation select,
+.reservation textarea {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #c6d3c2;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.reservation textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.reservation button {
+    background-color: #52785a;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reservation button:hover {
+    background-color: #365b40;
+}
+
+
 
 footer {
     width: 910px;
